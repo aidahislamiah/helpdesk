@@ -256,8 +256,8 @@
 
     <div class="container">
         <div class="greeting-card">
-            <div class="greeting-icon">👋</div>
-            <h1>Selamat datang, <span class="user-name">{{ Auth::user()->nama }}</span>!</h1>
+            <div class="greeting-icon"></div>
+            <h1>Selamat datang, <span class="user-name">{{ Auth::user()->nama }}</span>!👋</h1>
             <p>Senang melihat Anda. Mari kita mulai mengelola pengaduan hari ini.</p>
         </div>
 
